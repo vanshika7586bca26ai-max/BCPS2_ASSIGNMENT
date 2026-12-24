@@ -1,0 +1,16 @@
+digraph G {
+ graph [rankdir=TB, bgcolor="white", pad=0.25, nodesep=0.4, ranksep=0.45, labelloc=t, label="Area of a rectangle", fontsize=19, fontname="DejaVu Sans Bold"];
+ node [style="filled", fontname="DejaVu Sans", fontsize=11, color="#34465c", margin="0.18,0.10"];
+ edge [fontname="DejaVu Sans", fontsize=10, color="#40536a", arrowsize=0.7];
+n0 [label="End", shape=oval, fillcolor="#dcece4"];
+n1 [label="Start", shape=oval, fillcolor="#dcece4"];
+n2 [label="Output area", shape=parallelogram, fillcolor="#e8f4f6"];
+n3 [label="area ← length * breadth", shape=box, fillcolor="#eaf1fa"];
+n4 [label="Input breadth", shape=parallelogram, fillcolor="#e8f4f6"];
+n5 [label="Input length", shape=parallelogram, fillcolor="#e8f4f6"];
+n2 -> n0;
+n3 -> n2;
+n4 -> n3;
+n5 -> n4;
+n1 -> n5;
+}

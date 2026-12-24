@@ -1,0 +1,4 @@
+Inputs (in order): 10000, 5, 2
+
+Expected console output:
+1000.0

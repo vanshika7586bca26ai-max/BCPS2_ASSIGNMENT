@@ -1,0 +1,18 @@
+digraph G {
+ graph [rankdir=TB, bgcolor="white", pad=0.25, nodesep=0.4, ranksep=0.45, labelloc=t, label="Simple interest", fontsize=19, fontname="DejaVu Sans Bold"];
+ node [style="filled", fontname="DejaVu Sans", fontsize=11, color="#34465c", margin="0.18,0.10"];
+ edge [fontname="DejaVu Sans", fontsize=10, color="#40536a", arrowsize=0.7];
+n0 [label="End", shape=oval, fillcolor="#dcece4"];
+n1 [label="Start", shape=oval, fillcolor="#dcece4"];
+n2 [label="Output interest", shape=parallelogram, fillcolor="#e8f4f6"];
+n3 [label="interest ← principal * rate * time / 100", shape=box, fillcolor="#eaf1fa"];
+n4 [label="Input time", shape=parallelogram, fillcolor="#e8f4f6"];
+n5 [label="Input rate", shape=parallelogram, fillcolor="#e8f4f6"];
+n6 [label="Input principal", shape=parallelogram, fillcolor="#e8f4f6"];
+n2 -> n0;
+n3 -> n2;
+n4 -> n3;
+n5 -> n4;
+n6 -> n5;
+n1 -> n6;
+}

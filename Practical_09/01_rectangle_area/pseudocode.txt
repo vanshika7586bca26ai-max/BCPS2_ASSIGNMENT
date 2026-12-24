@@ -1,0 +1,6 @@
+START
+    INPUT length (prompt: "Enter length")
+    INPUT breadth (prompt: "Enter breadth")
+    area <- length * breadth
+    OUTPUT area
+END

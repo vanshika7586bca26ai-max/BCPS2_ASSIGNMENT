@@ -1,0 +1,7 @@
+START
+    INPUT principal (prompt: "Enter principal")
+    INPUT rate (prompt: "Enter rate")
+    INPUT time (prompt: "Enter time")
+    interest <- principal * rate * time / 100
+    OUTPUT interest
+END

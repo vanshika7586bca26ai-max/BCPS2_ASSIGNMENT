@@ -1,0 +1,34 @@
+# Practical 09 — Area of a rectangle
+
+## Aim
+Develop a RAPTOR flowchart for area of a rectangle.
+
+Assume nonnegative dimensions.
+
+## Flowchart
+
+![Flowchart](flowchart.svg)
+
+## Pseudocode / RAPTOR construction
+
+```text
+START
+    INPUT length (prompt: "Enter length")
+    INPUT breadth (prompt: "Enter breadth")
+    area <- length * breadth
+    OUTPUT area
+END
+```
+
+Each INPUT, assignment and OUTPUT line is a separate symbol. For an IF, insert a Selection with its condition and place the THEN and ELSE symbols on the Yes and No branches. For LOOP, insert a Loop and enter the stated exit condition, putting the body on the No/continue path after the condition. Leave the Yes path to exit. Save as `rectangle_area.rap` in RAPTOR and execute.
+
+## Sample test
+
+```text
+Inputs (in order): 8, 5
+
+Expected console output:
+40
+```
+
+The sample was checked with a separate logic interpreter, not with RAPTOR.
