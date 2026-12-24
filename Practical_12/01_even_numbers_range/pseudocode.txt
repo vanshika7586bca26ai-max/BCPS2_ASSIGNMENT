@@ -1,0 +1,11 @@
+START
+    INPUT first (prompt: "Enter first")
+    INPUT last (prompt: "Enter last")
+    i <- first
+    LOOP (exit when i > last)
+        IF i mod 2 = 0 THEN
+            OUTPUT i
+        END IF
+        i <- i + 1
+    END LOOP
+END

@@ -1,0 +1,28 @@
+digraph G {
+ graph [rankdir=TB, bgcolor="white", pad=0.25, nodesep=0.4, ranksep=0.45, labelloc=t, label="Factorial of a number", fontsize=19, fontname="DejaVu Sans Bold"];
+ node [style="filled", fontname="DejaVu Sans", fontsize=11, color="#34465c", margin="0.18,0.10"];
+ edge [fontname="DejaVu Sans", fontsize=10, color="#40536a", arrowsize=0.7];
+n0 [label="End", shape=oval, fillcolor="#dcece4"];
+n1 [label="Start", shape=oval, fillcolor="#dcece4"];
+n2 [label="n < 0?", shape=diamond, fillcolor="#fff2d8"];
+n3 [label="Output \"Factorial is undefined for negative numbers\"", shape=parallelogram, fillcolor="#e8f4f6"];
+n4 [label="Output fact", shape=parallelogram, fillcolor="#e8f4f6"];
+n5 [label="Exit loop?\ni > n", shape=diamond, fillcolor="#fff2d8"];
+n6 [label="i ← i + 1", shape=box, fillcolor="#eaf1fa"];
+n7 [label="fact ← fact * i", shape=box, fillcolor="#eaf1fa"];
+n8 [label="i ← 1", shape=box, fillcolor="#eaf1fa"];
+n9 [label="fact ← 1", shape=box, fillcolor="#eaf1fa"];
+n10 [label="Input n", shape=parallelogram, fillcolor="#e8f4f6"];
+n3 -> n0;
+n2 -> n3 [label="Yes"];
+n4 -> n0;
+n5 -> n4 [label="Yes"];
+n6 -> n5;
+n7 -> n6;
+n5 -> n7 [label="No"];
+n8 -> n5;
+n9 -> n8;
+n2 -> n9 [label="No"];
+n10 -> n2;
+n1 -> n10;
+}

@@ -1,0 +1,7 @@
+Inputs (in order): 3, 11
+
+Expected console output:
+4
+6
+8
+10

@@ -1,0 +1,24 @@
+digraph G {
+ graph [rankdir=TB, bgcolor="white", pad=0.25, nodesep=0.4, ranksep=0.45, labelloc=t, label="Even numbers in a given range", fontsize=19, fontname="DejaVu Sans Bold"];
+ node [style="filled", fontname="DejaVu Sans", fontsize=11, color="#34465c", margin="0.18,0.10"];
+ edge [fontname="DejaVu Sans", fontsize=10, color="#40536a", arrowsize=0.7];
+n0 [label="End", shape=oval, fillcolor="#dcece4"];
+n1 [label="Start", shape=oval, fillcolor="#dcece4"];
+n2 [label="Exit loop?\ni > last", shape=diamond, fillcolor="#fff2d8"];
+n3 [label="i ← i + 1", shape=box, fillcolor="#eaf1fa"];
+n4 [label="i mod 2 = 0?", shape=diamond, fillcolor="#fff2d8"];
+n5 [label="Output i", shape=parallelogram, fillcolor="#e8f4f6"];
+n6 [label="i ← first", shape=box, fillcolor="#eaf1fa"];
+n7 [label="Input last", shape=parallelogram, fillcolor="#e8f4f6"];
+n8 [label="Input first", shape=parallelogram, fillcolor="#e8f4f6"];
+n2 -> n0 [label="Yes"];
+n3 -> n2;
+n5 -> n3;
+n4 -> n5 [label="Yes"];
+n4 -> n3 [label="No"];
+n2 -> n4 [label="No"];
+n6 -> n2;
+n7 -> n6;
+n8 -> n7;
+n1 -> n8;
+}

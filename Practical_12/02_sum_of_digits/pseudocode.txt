@@ -1,0 +1,11 @@
+START
+    INPUT n (prompt: "Enter n")
+    temp <- abs(n)
+    total <- 0
+    LOOP (exit when temp = 0)
+        digit <- temp mod 10
+        total <- total + digit
+        temp <- floor(temp / 10)
+    END LOOP
+    OUTPUT total
+END

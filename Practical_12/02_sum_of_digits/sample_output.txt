@@ -1,0 +1,4 @@
+Inputs (in order): 583
+
+Expected console output:
+16

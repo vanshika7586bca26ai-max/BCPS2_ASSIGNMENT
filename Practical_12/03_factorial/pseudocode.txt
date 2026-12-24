@@ -1,0 +1,14 @@
+START
+    INPUT n (prompt: "Enter n")
+    IF n < 0 THEN
+        OUTPUT "Factorial is undefined for negative numbers"
+    ELSE
+        fact <- 1
+        i <- 1
+        LOOP (exit when i > n)
+            fact <- fact * i
+            i <- i + 1
+        END LOOP
+        OUTPUT fact
+    END IF
+END
