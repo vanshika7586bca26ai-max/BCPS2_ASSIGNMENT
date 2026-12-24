@@ -1,0 +1,4 @@
+Inputs (in order): 12, 45, 30
+
+Expected console output:
+45

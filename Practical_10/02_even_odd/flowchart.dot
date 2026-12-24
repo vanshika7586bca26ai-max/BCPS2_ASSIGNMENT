@@ -1,0 +1,17 @@
+digraph G {
+ graph [rankdir=TB, bgcolor="white", pad=0.25, nodesep=0.4, ranksep=0.45, labelloc=t, label="Even or odd", fontsize=19, fontname="DejaVu Sans Bold"];
+ node [style="filled", fontname="DejaVu Sans", fontsize=11, color="#34465c", margin="0.18,0.10"];
+ edge [fontname="DejaVu Sans", fontsize=10, color="#40536a", arrowsize=0.7];
+n0 [label="End", shape=oval, fillcolor="#dcece4"];
+n1 [label="Start", shape=oval, fillcolor="#dcece4"];
+n2 [label="n mod 2 = 0?", shape=diamond, fillcolor="#fff2d8"];
+n3 [label="Output \"Even\"", shape=parallelogram, fillcolor="#e8f4f6"];
+n4 [label="Output \"Odd\"", shape=parallelogram, fillcolor="#e8f4f6"];
+n5 [label="Input n", shape=parallelogram, fillcolor="#e8f4f6"];
+n3 -> n0;
+n2 -> n3 [label="Yes"];
+n4 -> n0;
+n2 -> n4 [label="No"];
+n5 -> n2;
+n1 -> n5;
+}

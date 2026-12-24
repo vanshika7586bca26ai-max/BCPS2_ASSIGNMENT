@@ -1,0 +1,28 @@
+digraph G {
+ graph [rankdir=TB, bgcolor="white", pad=0.25, nodesep=0.4, ranksep=0.45, labelloc=t, label="Largest among three numbers", fontsize=19, fontname="DejaVu Sans Bold"];
+ node [style="filled", fontname="DejaVu Sans", fontsize=11, color="#34465c", margin="0.18,0.10"];
+ edge [fontname="DejaVu Sans", fontsize=10, color="#40536a", arrowsize=0.7];
+n0 [label="End", shape=oval, fillcolor="#dcece4"];
+n1 [label="Start", shape=oval, fillcolor="#dcece4"];
+n2 [label="Output largest", shape=parallelogram, fillcolor="#e8f4f6"];
+n3 [label="c > largest?", shape=diamond, fillcolor="#fff2d8"];
+n4 [label="largest ← c", shape=box, fillcolor="#eaf1fa"];
+n5 [label="b > largest?", shape=diamond, fillcolor="#fff2d8"];
+n6 [label="largest ← b", shape=box, fillcolor="#eaf1fa"];
+n7 [label="largest ← a", shape=box, fillcolor="#eaf1fa"];
+n8 [label="Input c", shape=parallelogram, fillcolor="#e8f4f6"];
+n9 [label="Input b", shape=parallelogram, fillcolor="#e8f4f6"];
+n10 [label="Input a", shape=parallelogram, fillcolor="#e8f4f6"];
+n2 -> n0;
+n4 -> n2;
+n3 -> n4 [label="Yes"];
+n3 -> n2 [label="No"];
+n6 -> n3;
+n5 -> n6 [label="Yes"];
+n5 -> n3 [label="No"];
+n7 -> n5;
+n8 -> n7;
+n9 -> n8;
+n10 -> n9;
+n1 -> n10;
+}

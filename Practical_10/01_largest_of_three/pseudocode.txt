@@ -1,0 +1,13 @@
+START
+    INPUT a (prompt: "Enter a")
+    INPUT b (prompt: "Enter b")
+    INPUT c (prompt: "Enter c")
+    largest <- a
+    IF b > largest THEN
+        largest <- b
+    END IF
+    IF c > largest THEN
+        largest <- c
+    END IF
+    OUTPUT largest
+END

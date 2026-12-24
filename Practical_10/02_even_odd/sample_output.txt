@@ -1,0 +1,4 @@
+Inputs (in order): 17
+
+Expected console output:
+Odd
