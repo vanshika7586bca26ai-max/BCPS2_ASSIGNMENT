@@ -1,0 +1,28 @@
+digraph G {
+ graph [rankdir=TB, bgcolor="white", pad=0.25, nodesep=0.4, ranksep=0.45, labelloc=t, label="Salary calculation with allowances", fontsize=19, fontname="DejaVu Sans Bold"];
+ node [style="filled", fontname="DejaVu Sans", fontsize=11, color="#34465c", margin="0.18,0.10"];
+ edge [fontname="DejaVu Sans", fontsize=10, color="#40536a", arrowsize=0.7];
+n0 [label="End", shape=oval, fillcolor="#dcece4"];
+n1 [label="Start", shape=oval, fillcolor="#dcece4"];
+n2 [label="Output gross", shape=parallelogram, fillcolor="#e8f4f6"];
+n3 [label="Output da", shape=parallelogram, fillcolor="#e8f4f6"];
+n4 [label="Output hra", shape=parallelogram, fillcolor="#e8f4f6"];
+n5 [label="gross ← basic + hra + da + other_allowance", shape=box, fillcolor="#eaf1fa"];
+n6 [label="da ← basic * da_rate / 100", shape=box, fillcolor="#eaf1fa"];
+n7 [label="hra ← basic * hra_rate / 100", shape=box, fillcolor="#eaf1fa"];
+n8 [label="Input other_allowance", shape=parallelogram, fillcolor="#e8f4f6"];
+n9 [label="Input da_rate", shape=parallelogram, fillcolor="#e8f4f6"];
+n10 [label="Input hra_rate", shape=parallelogram, fillcolor="#e8f4f6"];
+n11 [label="Input basic", shape=parallelogram, fillcolor="#e8f4f6"];
+n2 -> n0;
+n3 -> n2;
+n4 -> n3;
+n5 -> n4;
+n6 -> n5;
+n7 -> n6;
+n8 -> n7;
+n9 -> n8;
+n10 -> n9;
+n11 -> n10;
+n1 -> n11;
+}

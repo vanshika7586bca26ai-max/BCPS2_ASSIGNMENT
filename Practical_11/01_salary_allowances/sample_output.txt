@@ -1,0 +1,6 @@
+Inputs (in order): 20000, 20, 10, 1000
+
+Expected console output:
+4000.0
+2000.0
+27000.0

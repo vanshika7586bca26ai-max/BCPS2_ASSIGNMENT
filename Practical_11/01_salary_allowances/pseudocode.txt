@@ -1,0 +1,12 @@
+START
+    INPUT basic (prompt: "Enter basic")
+    INPUT hra_rate (prompt: "Enter hra_rate")
+    INPUT da_rate (prompt: "Enter da_rate")
+    INPUT other_allowance (prompt: "Enter other_allowance")
+    hra <- basic * hra_rate / 100
+    da <- basic * da_rate / 100
+    gross <- basic + hra + da + other_allowance
+    OUTPUT hra
+    OUTPUT da
+    OUTPUT gross
+END
