@@ -1,0 +1,25 @@
+Inputs (in order): 1000, 1, 2, 300, 3, 500, 4
+
+Expected console output:
+1. Balance inquiry
+2. Withdrawal
+3. Deposit
+4. Exit
+1000
+1. Balance inquiry
+2. Withdrawal
+3. Deposit
+4. Exit
+Withdrawal successful
+700
+1. Balance inquiry
+2. Withdrawal
+3. Deposit
+4. Exit
+Deposit successful
+1200
+1. Balance inquiry
+2. Withdrawal
+3. Deposit
+4. Exit
+Thank you
