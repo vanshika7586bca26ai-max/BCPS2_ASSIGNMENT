@@ -1,0 +1,28 @@
+START
+    INPUT n (prompt: "Enter n")
+    IF n < 0 THEN
+        OUTPUT "Not an Armstrong number"
+    ELSE
+        temp <- n
+        digits <- 0
+        LOOP (exit when temp = 0)
+            digits <- digits + 1
+            temp <- floor(temp / 10)
+        END LOOP
+        IF digits = 0 THEN
+            digits <- 1
+        END IF
+        temp <- n
+        total <- 0
+        LOOP (exit when temp = 0)
+            digit <- temp mod 10
+            total <- total + digit ^ digits
+            temp <- floor(temp / 10)
+        END LOOP
+        IF total = n THEN
+            OUTPUT "Armstrong number"
+        ELSE
+            OUTPUT "Not an Armstrong number"
+        END IF
+    END IF
+END

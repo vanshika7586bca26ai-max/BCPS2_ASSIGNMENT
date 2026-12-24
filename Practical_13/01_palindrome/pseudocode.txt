@@ -1,0 +1,19 @@
+START
+    INPUT n (prompt: "Enter n")
+    IF n < 0 THEN
+        OUTPUT "Not a palindrome"
+    ELSE
+        temp <- n
+        reverse_num <- 0
+        LOOP (exit when temp = 0)
+            digit <- temp mod 10
+            reverse_num <- reverse_num * 10 + digit
+            temp <- floor(temp / 10)
+        END LOOP
+        IF reverse_num = n THEN
+            OUTPUT "Palindrome"
+        ELSE
+            OUTPUT "Not a palindrome"
+        END IF
+    END IF
+END

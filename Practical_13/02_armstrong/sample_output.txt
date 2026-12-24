@@ -1,0 +1,4 @@
+Inputs (in order): 9474
+
+Expected console output:
+Armstrong number

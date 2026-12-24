@@ -1,0 +1,4 @@
+Inputs (in order): 1221
+
+Expected console output:
+Palindrome
