@@ -1,0 +1,17 @@
+START
+    INPUT n (prompt: "Enter n")
+    IF n < 0 THEN
+        OUTPUT "Invalid number of terms"
+    ELSE
+        a <- 0
+        b <- 1
+        i <- 0
+        LOOP (exit when i >= n)
+            OUTPUT a
+            next_term <- a + b
+            a <- b
+            b <- next_term
+            i <- i + 1
+        END LOOP
+    END IF
+END

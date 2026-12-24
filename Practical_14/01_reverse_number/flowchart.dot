@@ -1,0 +1,30 @@
+digraph G {
+ graph [rankdir=TB, bgcolor="white", pad=0.25, nodesep=0.4, ranksep=0.45, labelloc=t, label="Reverse a number", fontsize=19, fontname="DejaVu Sans Bold"];
+ node [style="filled", fontname="DejaVu Sans", fontsize=11, color="#34465c", margin="0.18,0.10"];
+ edge [fontname="DejaVu Sans", fontsize=10, color="#40536a", arrowsize=0.7];
+n0 [label="End", shape=oval, fillcolor="#dcece4"];
+n1 [label="Start", shape=oval, fillcolor="#dcece4"];
+n2 [label="Output reverse_num", shape=parallelogram, fillcolor="#e8f4f6"];
+n3 [label="n < 0?", shape=diamond, fillcolor="#fff2d8"];
+n4 [label="reverse_num ← 0 - reverse_num", shape=box, fillcolor="#eaf1fa"];
+n5 [label="Exit loop?\ntemp = 0", shape=diamond, fillcolor="#fff2d8"];
+n6 [label="temp ← floor(temp / 10)", shape=box, fillcolor="#eaf1fa"];
+n7 [label="reverse_num ← reverse_num * 10 + digit", shape=box, fillcolor="#eaf1fa"];
+n8 [label="digit ← temp mod 10", shape=box, fillcolor="#eaf1fa"];
+n9 [label="reverse_num ← 0", shape=box, fillcolor="#eaf1fa"];
+n10 [label="temp ← abs(n)", shape=box, fillcolor="#eaf1fa"];
+n11 [label="Input n", shape=parallelogram, fillcolor="#e8f4f6"];
+n2 -> n0;
+n4 -> n2;
+n3 -> n4 [label="Yes"];
+n3 -> n2 [label="No"];
+n5 -> n3 [label="Yes"];
+n6 -> n5;
+n7 -> n6;
+n8 -> n7;
+n5 -> n8 [label="No"];
+n9 -> n5;
+n10 -> n9;
+n11 -> n10;
+n1 -> n11;
+}

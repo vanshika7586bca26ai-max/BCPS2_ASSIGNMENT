@@ -1,0 +1,4 @@
+Inputs (in order): -1230
+
+Expected console output:
+-321
